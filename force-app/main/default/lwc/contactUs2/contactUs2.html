@@ -1,0 +1,392 @@
+<template>
+    <div class="cu2-root">
+
+        <!-- ═══════════════ HERO ═══════════════ -->
+        <div class="cu2-hero">
+            <div class="cu2-hero-bg">
+                <div class="cu2-grid-lines"></div>
+                <div class="cu2-orb cu2-orb-1"></div>
+                <div class="cu2-orb cu2-orb-2"></div>
+            </div>
+
+            <div class="cu2-hero-content">
+                <div class="cu2-badge">
+                    <span class="cu2-badge-dot"></span>
+                    <span>Available 24 / 7</span>
+                </div>
+
+                <h1 class="cu2-hero-title">
+                    Your Insurance.<br/>
+                    <span class="cu2-hero-title-accent">We've Got You.</span>
+                </h1>
+
+                <p class="cu2-hero-sub">
+                    Whether it's a claim, a quote, or a question — our specialists
+                    are ready to assist you within minutes.
+                </p>
+
+                <div class="cu2-stats">
+                    <div class="cu2-stat">
+                        <span class="cu2-stat-val">98%</span>
+                        <span class="cu2-stat-lbl">Satisfaction Rate</span>
+                    </div>
+                    <div class="cu2-stat-divider"></div>
+                    <div class="cu2-stat">
+                        <span class="cu2-stat-val">&lt;15m</span>
+                        <span class="cu2-stat-lbl">Avg Response</span>
+                    </div>
+                    <div class="cu2-stat-divider"></div>
+                    <div class="cu2-stat">
+                        <span class="cu2-stat-val">50k+</span>
+                        <span class="cu2-stat-lbl">Clients Served</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cu2-hero-card">
+                <div class="cu2-card-tag">Quick Contact</div>
+                <div class="cu2-contact-methods">
+
+                    <a href="tel:+212522123456" class="cu2-method">
+                        <div class="cu2-method-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .01h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+                            </svg>
+                        </div>
+                        <div class="cu2-method-info">
+                            <span class="cu2-method-label">Call Us</span>
+                            <span class="cu2-method-value">+212 522 123 456</span>
+                        </div>
+                        <span class="cu2-method-arrow">→</span>
+                    </a>
+
+                    <a href="mailto:contact@insurance.ma" class="cu2-method">
+                        <div class="cu2-method-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </div>
+                        <div class="cu2-method-info">
+                            <span class="cu2-method-label">Email Us</span>
+                            <span class="cu2-method-value">SaiyanInsurance@insurance.ma</span>
+                        </div>
+                        <span class="cu2-method-arrow">→</span>
+                    </a>
+
+                    <a href="#" class="cu2-method" onclick={openMap}>
+                        <div class="cu2-method-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div class="cu2-method-info">
+                            <span class="cu2-method-label">Visit Us</span>
+                            <span class="cu2-method-value">Casablanca,</span>
+                        </div>
+                        <span class="cu2-method-arrow">→</span>
+                    </a>
+
+                </div>
+
+                <div class="cu2-cert">
+                    <span class="cu2-cert-icon">🏅</span>
+                    <div>
+                        <span class="cu2-cert-title">ACAPS Certified</span>
+                        <span class="cu2-cert-num">Approval № 2024-INS-042</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ═══════════════ FORM SECTION ═══════════════ -->
+        <div class="cu2-form-section">
+            <div class="cu2-form-left">
+                <div class="cu2-section-label">
+                    <div class="cu2-label-line"></div>
+                    <span>Send a Message</span>
+                </div>
+                <h2 class="cu2-section-title">
+                    Tell us how<br/>we can <em class="cu2-em">help</em>.
+                </h2>
+                <p class="cu2-section-desc">
+                    Fill in the form and one of our insurance specialists will
+                    get back to you within 24 business hours.
+                </p>
+
+                <div class="cu2-promise-list">
+                    <div class="cu2-promise">
+                        <span class="cu2-promise-check">✓</span>
+                        <span>No spam, ever</span>
+                    </div>
+                    <div class="cu2-promise">
+                        <span class="cu2-promise-check">✓</span>
+                        <span>Your data is encrypted &amp; secure</span>
+                    </div>
+                    <div class="cu2-promise">
+                        <span class="cu2-promise-check">✓</span>
+                        <span>Dedicated specialist assigned to your case</span>
+                    </div>
+                </div>
+
+                <div class="cu2-hours">
+                    <div class="cu2-hours-row">
+                        <span class="cu2-hours-day">Mon – Fri</span>
+                        <span class="cu2-hours-time">8:00 AM – 8:00 PM</span>
+                    </div>
+                    <div class="cu2-hours-row">
+                        <span class="cu2-hours-day">Saturday</span>
+                        <span class="cu2-hours-time">9:00 AM – 6:00 PM</span>
+                    </div>
+                    <div class="cu2-hours-row">
+                        <span class="cu2-hours-day">Sunday</span>
+                        <span class="cu2-hours-time">Emergency only</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cu2-form-right">
+
+                <!-- SUCCESS BANNER -->
+                <template if:true={showSuccess}>
+                    <div class="cu2-banner cu2-banner-success">
+                        <div class="cu2-banner-icon">✓</div>
+                        <div>
+                            <strong>Message sent successfully!</strong>
+                            <p>Thank you {formData.firstName}! We'll reach out to you within 24 hours.</p>
+                        </div>
+                    </div>
+                </template>
+
+                <!-- ERROR BANNER -->
+                <template if:true={showError}>
+                    <div class="cu2-banner cu2-banner-error">
+                        <div class="cu2-banner-icon">!</div>
+                        <div>
+                            <strong>Something went wrong</strong>
+                            <p>{errorMessage}</p>
+                        </div>
+                    </div>
+                </template>
+
+                <form class="cu2-form" onsubmit={handleSubmit}>
+
+                    <!-- Step indicator -->
+                    <div class="cu2-steps">
+                        <div class="cu2-step cu2-step-active">
+                            <span class="cu2-step-num">1</span>
+                            <span class="cu2-step-lbl">Your Info</span>
+                        </div>
+                        <div class="cu2-step-bar"></div>
+                        <div class="cu2-step cu2-step-active">
+                            <span class="cu2-step-num">2</span>
+                            <span class="cu2-step-lbl">Your Need</span>
+                        </div>
+                        <div class="cu2-step-bar"></div>
+                        <div class="cu2-step">
+                            <span class="cu2-step-num">3</span>
+                            <span class="cu2-step-lbl">Send</span>
+                        </div>
+                    </div>
+
+                    <!-- Row: First + Last name -->
+                    <div class="cu2-row">
+                        <div class="cu2-field">
+                            <label class="cu2-label" for="cu2-firstName">First Name <span class="cu2-req">*</span></label>
+                            <input
+                                type="text"
+                                id="cu2-firstName"
+                                name="firstName"
+                                class="cu2-input"
+                                placeholder="firstName"
+                                value={formData.firstName}
+                                oninput={handleInput}
+                                required />
+                        </div>
+                        <div class="cu2-field">
+                            <label class="cu2-label" for="cu2-lastName">Last Name <span class="cu2-req">*</span></label>
+                            <input
+                                type="text"
+                                id="cu2-lastName"
+                                name="lastName"
+                                class="cu2-input"
+                                placeholder="lastName"
+                                value={formData.lastName}
+                                oninput={handleInput}
+                                required />
+                        </div>
+                    </div>
+
+                    <!-- Row: Email + Phone -->
+                    <div class="cu2-row">
+                        <div class="cu2-field">
+                            <label class="cu2-label" for="cu2-email">Email <span class="cu2-req">*</span></label>
+                            <input
+                                type="email"
+                                id="cu2-email"
+                                name="email"
+                                class="cu2-input"
+                                placeholder="ahmed@example.com"
+                                value={formData.email}
+                                oninput={handleInput}
+                                required />
+                        </div>
+                        <div class="cu2-field">
+                            <label class="cu2-label" for="cu2-phone">Phone <span class="cu2-req">*</span></label>
+                            <input
+                                type="tel"
+                                id="cu2-phone"
+                                name="phone"
+                                class="cu2-input"
+                                placeholder="0661 234 567"
+                                value={formData.phone}
+                                oninput={handleInput}
+                                required />
+                        </div>
+                    </div>
+
+                    <!-- Insurance type -->
+                    <div class="cu2-field">
+                        <label class="cu2-label">Insurance Type <span class="cu2-req">*</span></label>
+                        <div class="cu2-type-grid">
+                            <template for:each={insuranceTypes} for:item="type">
+                                <button
+                                    key={type.value}
+                                    type="button"
+                                    class={type.cssClass}
+                                    data-value={type.value}
+                                    onclick={handleTypeSelect}>
+                                    <span class="cu2-type-icon">{type.icon}</span>
+                                    <span class="cu2-type-name">{type.label}</span>
+                                </button>
+                            </template>
+                        </div>
+                    </div>
+
+                    <!-- Subject -->
+                    <div class="cu2-field">
+                        <label class="cu2-label" for="cu2-subject">Subject <span class="cu2-req">*</span></label>
+                        <div class="cu2-select-wrap">
+                            <select
+                                id="cu2-subject"
+                                name="subject"
+                                class="cu2-select"
+                                value={formData.subject}
+                                onchange={handleInput}
+                                required>
+                                <option value="">Select a subject...</option>
+                                <option value="quote">Request a Quote</option>
+                                <option value="claim">File a Claim</option>
+                                <option value="contract">Contract Question</option>
+                                <option value="cancellation">Policy Cancellation</option>
+                                <option value="renewal">Policy Renewal</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <span class="cu2-select-arrow">▾</span>
+                        </div>
+                    </div>
+
+                    <!-- Message -->
+                    <div class="cu2-field">
+                        <label class="cu2-label" for="cu2-message">
+                            Message <span class="cu2-req">*</span>
+                            <span class="cu2-char-count">{charCount}/500</span>
+                        </label>
+                        <textarea
+                            id="cu2-message"
+                            name="message"
+                            class="cu2-textarea"
+                            rows="5"
+                            placeholder="Describe your situation in detail so we can assist you better..."
+                            value={formData.message}
+                            oninput={handleInput}
+                            required></textarea>
+                    </div>
+
+                    <!-- Preferred contact -->
+                    <div class="cu2-field">
+                        <label class="cu2-label">Preferred Contact Method</label>
+                        <div class="cu2-radio-group">
+                            <label class="cu2-radio">
+                                <input type="radio" name="contactMethod" value="email" checked onchange={handleInput} />
+                                <span class="cu2-radio-box"></span>
+                                <span>Email</span>
+                            </label>
+                            <label class="cu2-radio">
+                                <input type="radio" name="contactMethod" value="phone" onchange={handleInput} />
+                                <span class="cu2-radio-box"></span>
+                                <span>Phone</span>
+                            </label>
+                            <label class="cu2-radio">
+                                <input type="radio" name="contactMethod" value="whatsapp" onchange={handleInput} />
+                                <span class="cu2-radio-box"></span>
+                                <span>WhatsApp</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="cu2-divider"></div>
+
+                    <!-- Consent -->
+                    <label class="cu2-consent" onclick={toggleConsent}>
+                        <div class={consentBoxClass}></div>
+                        <span>
+                            I agree that my data will be processed in accordance with the
+                            <a href="#" class="cu2-consent-link">Privacy Policy</a>.
+                        </span>
+                    </label>
+
+                    <!-- Submit -->
+                    <button type="submit" class="cu2-submit" disabled={isSubmitting}>
+                        <template if:false={isSubmitting}>
+                            <span>Send Message</span>
+                            <span class="cu2-submit-arrow">→</span>
+                        </template>
+                        <template if:true={isSubmitting}>
+                            <div class="cu2-spinner"></div>
+                            <span>Sending...</span>
+                        </template>
+                    </button>
+
+                    <p class="cu2-secure">🔒 256-bit SSL encrypted · Your data is safe with us</p>
+
+                </form>
+            </div>
+        </div>
+
+        <!-- ═══════════════ FAQ ═══════════════ -->
+        <div class="cu2-faq">
+            <div class="cu2-section-label" style="justify-content:center;">
+                <div class="cu2-label-line"></div>
+                <span>FAQs</span>
+                <div class="cu2-label-line"></div>
+            </div>
+            <h2 class="cu2-faq-title">Common Questions</h2>
+
+            <div class="cu2-faq-grid">
+                <div class="cu2-faq-card">
+                    <span class="cu2-faq-n">01</span>
+                    <h3 class="cu2-faq-q">How fast will I get a response?</h3>
+                    <p class="cu2-faq-a">During business hours, we typically respond within 15 minutes by phone and within 24 hours by email.</p>
+                </div>
+                <div class="cu2-faq-card">
+                    <span class="cu2-faq-n">02</span>
+                    <h3 class="cu2-faq-q">Can I get a quote online?</h3>
+                    <p class="cu2-faq-a">Yes — select "Request a Quote" and describe your vehicle and coverage needs. We'll prepare a tailored offer.</p>
+                </div>
+                <div class="cu2-faq-card">
+                    <span class="cu2-faq-n">03</span>
+                    <h3 class="cu2-faq-q">How do I file a claim?</h3>
+                    <p class="cu2-faq-a">Call us immediately after an incident or submit through this form selecting "File a Claim". Our team will guide you.</p>
+                </div>
+                <div class="cu2-faq-card">
+                    <span class="cu2-faq-n">04</span>
+                    <h3 class="cu2-faq-q">Can I modify my policy?</h3>
+                    <p class="cu2-faq-a">Absolutely. Send your request through the form and your assigned specialist will process the changes.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</template>
